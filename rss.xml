@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+ <channel>
+
+ <title>Blog Maison de Cosmétique</title>
+ <link>index.html</link>
+<description>Blog de belleza, cuidado de piel, con rutinas y tips de cosmetica de gama alta.
+</description>
+
+  <item>
+   <title>Nuestra piel expuesta a bajas temperaturas
+   </title>
+   <link>html/blog.html</link>
+ <description>Nuestros consejos básicos para cuidar de tu piel en invierno
+  </description>
+</item>
+
+
+   <item>
+    <title>Rutina fácil y básica para un buen cuidado de piel.</title>
+    <link>html/blog.html</link>
+    <description>Consejos para seguir una rutina diaria de cuidado facial.</description>   
+    </item>
+
+    </channel>
+  </rss>

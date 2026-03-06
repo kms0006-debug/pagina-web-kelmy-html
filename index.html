@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Maison de Cosmétique</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="alternate" type="application/rss+xml" title="RSS Blog" href="rss.xml">
+</head>
+
+<body id="top">
+
+<header>
+    <h1>Maison de Cosmétique</h1>
+    <p>Cosmética de gama alta para el cuidado de tu piel</p>
+</header>
+
+<section class="hero">
+    <div class="hero-texto">
+        <h2>El lujo para tu piel</h2>
+        <p>El verdadero lujo empieza cuidándote a ti misma.</p>
+        <a class="btn-cta" href="html/productos.html">Ver productos</a>
+    </div>
+</section>
+
+<nav>
+    <ul>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="html/productos.html">Productos</a></li>
+        <li><a href="html/sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="html/blog.html">Blog</a></li>
+        <li><a href="html/contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+
+<main>
+<section>
+    <h2>Bienvenidos a Maison de Cosmétique</h2>
+    <br>
+    <p>
+        <img src="img/kelmy.jpg" alt="Crema cosmética de Maison de Cosmétique" width="500">
+        <br>
+        Esta es la página principal de nuestra tienda online de cosmética y también algo de maquillaje de gama alta.
+        Aquí encontrarás variedad de productos premium para el cuidado facial y corporal, así resaltar tu belleza.
+    </p>
+</section>
+</main>
+
+<section>
+    <h2>Productos destacados</h2>
+    <table border="1">
+        <tr>
+            <th>Producto</th>
+            <th>Categorías</th>
+            <th>Precio</th>
+            <th>Tipo de piel</th>
+        </tr>
+        <tr>
+            <td>ABEILLE ROYALE SÉRUM Guerlain</td>
+            <td>Cuidado facial</td>
+            <td>90 €</td>
+            <td>Todo tipo de piel</td>
+        </tr>
+        <tr>
+            <td>Advanced Night Repair Serúm</td>
+            <td>Cuidado facial</td>
+            <td>100 €</td>
+            <td>Adecuado todo tipo de pieles, incluso mixtas</td>
+        </tr>
+        <tr>
+            <td> Sensai Ultimate "The creamy soap"</td>
+            <td>Limpieza</td>
+            <td>60 €</td>
+            <td>Todo tipo de piel, incluso maduras</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <form>
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Tipo de piel:</label><br>
+        <select name="tipo_piel">
+            <option value="seca">Secas</option>
+            <option value="mixta">Mixtas</option>
+            <option value="grasa">Grasas</option>
+            <option value="sensible">Sensibles</option>
+        </select><br><br>
+
+        <label>¿Cuál es tu interés?</label><br>
+        <input type="radio" name="interes" value="cremas"> Cremas<br>
+        <input type="radio" name="interes" value="serum"> Sérum<br>
+        <input type="radio" name="interes" value="limpieza"> Limpieza<br><br>
+
+        <label>Message:</label><br>
+        <textarea name="mensaje"></textarea><br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</section>
+
+<section>
+    <br>
+    <h2>Producto estrella</h2>
+
+    <section class="video-destacado">
+        <div class="video-card video-inicio">
+            <video controls>
+                <source src="videos/video.mp4" type="video/mp4">
+                Tu navegador no soporta el vídeo.
+            </video>
+            <p>Conoce la experiencia Maison de Cosmétique</p>
+        </div>
+    </section>
+</section>
+
+<section>
+    <h2>Audio de bienvenida</h2>
+    <audio controls>
+        <source src="audio/music.mp3" type="audio/mpeg">
+        Tu navegador no soporta la reproducción de audio.
+    </audio>
+</section>
+
+<section class="newsletter">
+    <h2>Suscríbete a nuestra Newsletter</h2>
+    <form>
+        <input type="email" placeholder="Introduce tu correo" required>
+        <button type="submit">Suscribirme</button>
+    </form>
+</section>
+
+<aside>
+    <h3>Nuestra ubicación</h3>
+    <p>
+        Estamos ubicados en una buena zona para que vengas y deleites de una atención más personalizada
+        y sientas el verdadero lujo.
+    </p>
+    <br><br>
+
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.5484360898435!2d-3.703790484603587!3d40.41677597936495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42299780000001%3A0x123456789abcdef!2sMadrid!5e0!3m2!1ses!2ses!4v1700000000000"
+        width="360"
+        height="240"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</aside>
+
+<footer>
+    <p>&copy; 2026 Maison de Cosmétique</p>
+    <a href="rss.xml" target="_blank">🔔 Suscribirse al RSS</a>
+</footer>
+
+<a href="#top" class="btn-arriba">↑ Volver arriba</a>
+
+</body>
+</html>
